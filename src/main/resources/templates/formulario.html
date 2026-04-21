@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario de Personas</title>
+</head>
+<body>
+    <h2>Ingreso de Datos</h2>
+    <form th:action="@{/procesar}" method="post">
+        <label>Nombre:</label>
+        <input type="text" name="nombre" required placeholder="Ingresa tu Nombre"><br><br>
+        <label>Apellido:</label>
+        <input type="text" name="apellido" required placeholder="Ingresa tu Apellido"><br><br>
+        <label>Edad:</label>
+        <input type="text" name="edad" required placeholder="Ingresa tu edad"><br><br>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
